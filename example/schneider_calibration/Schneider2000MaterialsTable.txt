@@ -1,0 +1,20 @@
+# Schneider (2000) HU-to-Materials Table for GATE 10 (HounsfieldUnit_to_material)
+[Elements]
+Hydrogen
+Carbon
+Nitrogen
+Oxygen
+Phosphor
+Calcium
+Argon
+[/Elements]
+# HU_start  H      C      N      O      P      Ca     Ar     MaterialName
+-1050      0.0    0.0    0.755  0.232  0.0    0.0    0.013  Air
+-950       0.103  0.105  0.031  0.749  0.002  0.0    0.010  Lung
+-120       0.114  0.598  0.007  0.278  0.001  0.002  0.0    AdiposeTissue
+-20        0.106  0.145  0.022  0.720  0.003  0.004  0.0    SoftTissue
+40         0.102  0.143  0.034  0.710  0.005  0.006  0.0    Muscle
+120        0.095  0.455  0.025  0.355  0.021  0.049  0.0    MarrowBone
+300        0.056  0.235  0.050  0.434  0.072  0.153  0.0    TrabecularBone
+1000       0.034  0.155  0.042  0.435  0.103  0.231  0.0    CorticalBone
+3000       0.034  0.155  0.042  0.435  0.103  0.231  0.0    DenseBone

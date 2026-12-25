@@ -1,0 +1,19 @@
+# Core Monte Carlo Simulation Engine (GATE 10)
+opengate>=10.0.0
+
+# Web UI & Interactive Visualization
+streamlit>=1.35.0
+plotly>=5.22.0
+
+# Medical Image I/O & Numerical Computing
+SimpleITK>=2.3.1
+numpy>=1.26.0
+scipy>=1.13.0
+matplotlib>=3.9.0
+
+# Optional: Reading .root output trees for Energy Spectrum & Quantitative Analysis
+uproot>=5.3.0
+awkward>=2.6.0
+
+# System Resource Monitoring (CPU / RAM)
+psutil>=5.9.0

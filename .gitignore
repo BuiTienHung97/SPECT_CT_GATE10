@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Runtime & generated simulation data
+output/
+uploads/
+data/outputs/
+data/uploads/
+projects/
+*.root
